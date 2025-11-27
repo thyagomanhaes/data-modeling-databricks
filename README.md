@@ -1,2 +1,2 @@
 # data-modeling-databricks
-A practical example of building a data warehouse using the Medallion architecture in Databricks
+This repository provides a practical example of how to build a modern data warehouse in Databricks using the Medallion architecture. The Medallion design organizes data into three structured layers—Bronze, Silver, and Gold—to ensure scalability, reliability, and performance. By following this approach, raw data is ingested into the Bronze layer, refined and cleaned in the Silver layer, and transformed into business-ready datasets in the Gold layer.
